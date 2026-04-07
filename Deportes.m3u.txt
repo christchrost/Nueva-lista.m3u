@@ -1,0 +1,174 @@
+#EXTM3U
+
+1 bein sports 1
+http://yoshiro.cu.ma/deportivo111/1.m3u8
+
+2 ligue 1+ 5
+http://yoshiro.cu.ma/deportivo111/2.m3u8
+
+3 bein sports 3
+http://yoshiro.cu.ma/deportivo111/3.m3u8
+
+4 bein sports 4
+http://yoshiro.cu.ma/deportivo111/4.m3u8
+
+5 bein sports 5
+http://yoshiro.cu.ma/deportivo111/5.m3u8
+
+6 bein sports 6
+http://yoshiro.cu.ma/deportivo111/6.m3u8
+
+7 bein sports 7
+http://yoshiro.cu.ma/deportivo111/7.m3u8
+
+8 bein sports 8
+http://yoshiro.cu.ma/deportivo111/8.m3u8
+
+9 bein sports 9
+http://yoshiro.cu.ma/deportivo111/9.m3u8
+
+10 bein sports 10
+http://yoshiro.cu.ma/deportivo111/10.m3u8
+
+12 +foot
+http://yoshiro.cu.ma/deportivo111/12.m3u8
+
+53 liga tv hypermotion
+http://yoshiro.cu.ma/deportivo111/53.m3u8
+
+56 DAZN 1
+http://yoshiro.cu.ma/deportivo111/56.m3u8
+
+68 TUDN
+http://yoshiro.cu.ma/deportivo111/68.m3u8
+
+70 Fox deportes
+http://yoshiro.cu.ma/deportivo111/70.m3u8
+
+71 Espn deportes mx
+http://yoshiro.cu.ma/deportivo111/71.m3u8
+
+72 universo
+http://yoshiro.cu.ma/deportivo111/72.m3u8
+
+73 Telemundo
+http://yoshiro.cu.ma/deportivo111/73.m3u8
+
+74 IAS
+http://yoshiro.cu.ma/deportivo111/74.m3u8
+
+75 tnt premium
+http://yoshiro.cu.ma/deportivo111/75.m3u8
+
+76 ESPN
+http://yoshiro.cu.ma/deportivo111/76.m3u8
+
+77 tyc soports
+http://yoshiro.cu.ma/deportivo111/77.m3u8
+
+78 Fox sports
+http://yoshiro.cu.ma/deportivo111/78.m3u8
+
+79 Fox sports 2
+http://yoshiro.cu.ma/deportivo111/79.m3u8
+
+80 Fox sports 3
+http://yoshiro.cu.ma/deportivo111/80.m3u8
+
+81 win sports +
+http://yoshiro.cu.ma/deportivo111/81.m3u8
+
+82 win sports
+http://yoshiro.cu.ma/deportivo111/82.m3u8
+
+83 tnt sports premium
+http://yoshiro.cu.ma/deportivo111/83.m3u8
+
+84 L1 MAX
+http://yoshiro.cu.ma/deportivo111/84.m3u8
+
+87 Espn ar
+http://yoshiro.cu.ma/deportivo111/87.m3u8
+
+88 Espn 2
+http://yoshiro.cu.ma/deportivo111/88.m3u8
+
+89 Espn 3
+http://yoshiro.cu.ma/deportivo111/89.m3u8
+
+90 Espn 4
+http://yoshiro.cu.ma/deportivo111/90.m3u8
+
+91 Espn 5
+http://yoshiro.cu.ma/deportivo111/91.m3u8
+
+92 Espn 6
+http://yoshiro.cu.ma/deportivo111/92.m3u8
+
+93 Espn 7
+http://yoshiro.cu.ma/deportivo111/93.m3u8
+
+94 dsports
+http://yoshiro.cu.ma/deportivo111/94.m3u8
+
+95 DSports 2
+http://yoshiro.cu.ma/deportivo111/95.m3u8
+
+96 DSports +
+http://yoshiro.cu.ma/deportivo111/96.m3u8
+
+97 Espn mx
+http://yoshiro.cu.ma/deportivo111/97.m3u8
+
+98 Espn 2 mx
+http://yoshiro.cu.ma/deportivo111/98.m3u8
+
+99 Espn 3 mx
+http://yoshiro.cu.ma/deportivo111/99.m3u8
+
+100 Espn 4 MX
+http://yoshiro.cu.ma/deportivo111/100.m3u8
+
+101 Fox sports
+http://yoshiro.cu.ma/deportivo111/101.m3u8
+
+102 Fox sports 2
+http://yoshiro.cu.ma/deportivo111/102.m3u8
+
+103 Fox sports 3
+http://yoshiro.cu.ma/deportivo111/103.m3u8
+
+104 Fs premium
+http://yoshiro.cu.ma/deportivo111/104.m3u8
+
+105 AYM
+http://yoshiro.cu.ma/deportivo111/105.m3u8
+
+106 TUDN OP2
+http://yoshiro.cu.ma/deportivo111/106.m3u8
+
+107 TUDN OP3
+http://yoshiro.cu.ma/deportivo111/107.m3u8
+
+108 azteca 7
+http://yoshiro.cu.ma/deportivo111/108.m3u8
+
+109 DSports Uruguay premium
+http://yoshiro.cu.ma/deportivo111/109.m3u8
+
+117 premier
+http://yoshiro.cu.ma/deportivo111/117.m3u8
+
+126 tnt sports 1 HBO
+http://yoshiro.cu.ma/deportivo111/126.m3u8
+
+130 tnt sports 2 HBO
+http://yoshiro.cu.ma/deportivo111/130.m3u8
+
+131 tnt sports 3 HBO
+http://yoshiro.cu.ma/deportivo111/131.m3u8
+
+132 tnt sports 4 HBO
+http://yoshiro.cu.ma/deportivo111/132.m3u8
+
+
